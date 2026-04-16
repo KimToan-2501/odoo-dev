@@ -1,0 +1,702 @@
+2025-11-14 06:08:24,736 21816 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-11-14 06:08:24,738 21816 INFO ? odoo: Odoo version 19.0-20251008 
+2025-11-14 06:08:24,738 21816 INFO ? odoo: Using configuration file at c:\odoo-dev\odoo.conf 
+2025-11-14 06:08:24,738 21816 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\users\\loq\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\odoo-dev\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\addons']) 
+2025-11-14 06:08:24,738 21816 INFO ? odoo: database: openpg@localhost:5432 
+2025-11-14 06:08:25,653 21816 INFO ? odoo.service.server: HTTP service (werkzeug) running on LAPTOP-POIMJPEQ:8069 
+2025-11-14 06:08:25,740 21816 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 569, in cron_thread
+    with contextlib.closing(conn.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:09:04,717 29296 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-11-14 06:09:04,717 29296 INFO ? odoo: Odoo version 19.0-20251008 
+2025-11-14 06:09:04,717 29296 INFO ? odoo: Using configuration file at c:\odoo-dev\odoo.conf 
+2025-11-14 06:09:04,717 29296 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\users\\loq\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\odoo-dev\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\addons']) 
+2025-11-14 06:09:04,717 29296 INFO ? odoo: database: openpg@localhost:5432 
+2025-11-14 06:09:05,538 29296 INFO ? odoo.service.server: HTTP service (werkzeug) running on LAPTOP-POIMJPEQ:8069 
+2025-11-14 06:09:05,585 29296 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 569, in cron_thread
+    with contextlib.closing(conn.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:10:52,832 24128 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-11-14 06:10:52,839 24128 INFO ? odoo: Odoo version 19.0-20251008 
+2025-11-14 06:10:52,839 24128 INFO ? odoo: Using configuration file at c:\odoo-dev\odoo.conf 
+2025-11-14 06:10:52,839 24128 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\users\\loq\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\odoo-dev\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\addons']) 
+2025-11-14 06:10:52,839 24128 INFO ? odoo: database: openpg@localhost:5432 
+2025-11-14 06:10:53,732 24128 INFO ? odoo.service.server: HTTP service (werkzeug) running on LAPTOP-POIMJPEQ:8069 
+2025-11-14 06:10:53,780 24128 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 569, in cron_thread
+    with contextlib.closing(conn.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:11:33,425 21100 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-11-14 06:11:33,425 21100 INFO ? odoo: Odoo version 19.0-20251008 
+2025-11-14 06:11:33,425 21100 INFO ? odoo: Using configuration file at c:\odoo-dev\odoo.conf 
+2025-11-14 06:11:33,425 21100 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\users\\loq\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\odoo-dev\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\addons']) 
+2025-11-14 06:11:33,425 21100 INFO ? odoo: database: openpg@localhost:5432 
+2025-11-14 06:11:34,248 21100 INFO ? odoo.service.server: HTTP service (werkzeug) running on LAPTOP-POIMJPEQ:8069 
+2025-11-14 06:11:34,412 21100 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 569, in cron_thread
+    with contextlib.closing(conn.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:22:35,295 21100 INFO odoo odoo.modules.loading: loading 1 modules... 
+2025-11-14 06:22:35,296 21100 INFO odoo odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2025-11-14 06:22:35,390 21100 INFO odoo odoo.modules.loading: loading 121 modules... 
+2025-11-14 06:22:39,094 21100 INFO odoo odoo.modules.loading: 121 modules loaded in 3.70s, 0 queries (+0 extra) 
+2025-11-14 06:22:39,469 21100 INFO odoo odoo.modules.loading: Modules loaded. 
+2025-11-14 06:22:39,547 21100 INFO odoo odoo.registry: Registry loaded in 4.332s 
+2025-11-14 06:22:39,560 21100 INFO odoo odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2025-11-14 06:22:39,730 21100 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 570, in cron_thread
+    _run_cron(cr)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 562, in _run_cron
+    IrCron._process_jobs(db_name)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 154, in _process_jobs
+    cls._process_jobs_loop(cron_cr, job_ids=[job['id'] for job in jobs])
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 191, in _process_jobs_loop
+    registry[IrCron._name]._process_job(cron_cr, job)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 391, in _process_job
+    status = cls._run_job(job)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 459, in _run_job
+    cron._callback(job['cron_name'], job['ir_actions_server_id'])
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 608, in _callback
+    if self.pool != self.pool.check_signaling():
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\orm\registry.py", line 1044, in check_signaling
+    with nullcontext(cr) if cr is not None else closing(self.cursor(readonly=True)) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\orm\registry.py", line 1150, in cursor
+    return self._db.cursor()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:22:40,353 21100 INFO odoo odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2025-11-14 06:22:40,370 21100 INFO odoo odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2025-11-14 06:22:40,375 21100 INFO odoo odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-11-14 06:22:40,547 21100 INFO odoo odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-11-14 06:22:40,843 21100 INFO odoo odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2025-11-14 06:22:40,910 21100 INFO odoo odoo.addons.sms.models.sms_sms: GC'd 0 sms marked for deletion 
+2025-11-14 06:22:40,922 21100 INFO odoo odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2025-11-14 06:22:41,208 21100 INFO odoo odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index 
+2025-11-14 06:22:41,352 21100 INFO odoo odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 157; remaining 0; duration 1.80s) 
+2025-11-14 06:25:40,454 21100 INFO odoo odoo.addons.base.models.ir_http: Generating routing map for key 1 
+2025-11-14 06:25:40,542 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:25:40] "GET /websocket?version=saas-18.5-1 HTTP/1.1" 101 - 8 0.034 0.067
+2025-11-14 06:25:40,887 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:25:40] "POST /bus/has_missed_notifications HTTP/1.1" 200 - 2 0.002 0.007
+2025-11-14 06:25:40,964 21100 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2025-11-14 06:26:02,393 6396 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-11-14 06:26:02,395 6396 INFO ? odoo: Odoo version 19.0-20251008 
+2025-11-14 06:26:02,395 6396 INFO ? odoo: Using configuration file at c:\odoo-dev\odoo.conf 
+2025-11-14 06:26:02,396 6396 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\users\\loq\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\odoo-dev\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0.20251008\\server\\addons']) 
+2025-11-14 06:26:02,396 6396 INFO ? odoo: database: openpg@localhost:5432 
+2025-11-14 06:26:03,206 6396 INFO ? odoo.service.server: HTTP service (werkzeug) running on LAPTOP-POIMJPEQ:8069 
+2025-11-14 06:26:03,267 6396 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 569, in cron_thread
+    with contextlib.closing(conn.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:26:21,259 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:21] "POST /web/action/load HTTP/1.1" 200 - 11 0.018 0.009
+2025-11-14 06:26:23,202 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:23] "POST /web/dataset/call_kw/res.config.settings/get_views#res.config.settings.get_views HTTP/1.1" 200 - 398 0.158 1.451
+2025-11-14 06:26:23,523 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:23] "POST /web/dataset/call_kw/res.config.settings/onchange#res.config.settings.onchange HTTP/1.1" 200 - 223 0.137 0.123
+2025-11-14 06:26:23,995 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:23] "POST /base_setup/demo_active HTTP/1.1" 200 - 3 0.007 0.000
+2025-11-14 06:26:24,011 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:24] "POST /base_setup/data HTTP/1.1" 200 - 6 0.006 0.004
+2025-11-14 06:26:34,637 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:34] "GET /odoo/settings?debug=1 HTTP/1.1" 200 - 81 0.075 4.474
+2025-11-14 06:26:34,918 21100 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+    super().handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 362, in run_wsgi
+    execute(self.server.app)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 359, in execute
+    application_iter.close()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wsgi.py", line 260, in close
+    callback()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wrappers\response.py", line 407, in close
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 995, in <lambda>
+    response.call_on_close(lambda: cls._serve_forever(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 1109, in _serve_forever
+    for message in websocket.get_messages():
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 356, in get_messages
+    message = self._process_next_message()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 489, in _process_next_message
+    self._handle_control_frame(frame)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 639, in _handle_control_frame
+    self._send_close_frame(code, reason)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 581, in _send_close_frame
+    self._send_frame(CloseFrame(code, reason))
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 574, in _send_frame
+    return self._terminate()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 622, in _terminate
+    with acquire_cursor(self._db) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 236, in __exit__
+    self.commit()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 555, in commit
+    self.postcommit.run()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\misc.py", line 1156, in run
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\models\bus.py", line 157, in notify
+    with odoo.sql_db.db_connect("postgres").cursor() as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:26:34,918 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:34] "GET /web/webclient/load_menus HTTP/1.1" 200 - 17 0.039 0.223
+2025-11-14 06:26:35,424 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 6 0.039 0.142
+2025-11-14 06:26:35,424 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "GET /web/webclient/translations?hash=a75598e07c786a9e5058e4eff66d4ff5785c1550&lang=en_US HTTP/1.1" 200 - 2 0.000 0.295
+2025-11-14 06:26:35,475 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "GET /bus/websocket_worker_bundle?v=saas-18.5-1 HTTP/1.1" 304 - 4 0.040 0.171
+2025-11-14 06:26:35,487 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 12 0.097 0.140
+2025-11-14 06:26:35,550 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "POST /mail/data HTTP/1.1" 200 - 87 0.339 0.082
+2025-11-14 06:26:35,653 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "POST /web/dataset/call_kw/res.config.settings/get_views#res.config.settings.get_views HTTP/1.1" 200 - 267 0.216 0.307
+2025-11-14 06:26:35,802 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:35] "GET /websocket?version=saas-18.5-1 HTTP/1.1" 101 - 1 0.000 0.008
+2025-11-14 06:26:36,059 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:36] "POST /web/dataset/call_kw/res.config.settings/onchange#res.config.settings.onchange HTTP/1.1" 200 - 45 0.024 0.048
+2025-11-14 06:26:36,261 21100 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+    super().handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 362, in run_wsgi
+    execute(self.server.app)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 359, in execute
+    application_iter.close()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wsgi.py", line 260, in close
+    callback()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wrappers\response.py", line 407, in close
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 995, in <lambda>
+    response.call_on_close(lambda: cls._serve_forever(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 1112, in _serve_forever
+    req.serve_websocket_message(message)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 911, in serve_websocket_message
+    service_model.retrying(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\model.py", line 184, in retrying
+    result = func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 922, in _serve_ir_websocket
+    self.env["ir.websocket"]._serve_ir_websocket(event_name, data)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\ir_websocket.py", line 31, in _serve_ir_websocket
+    self._update_mail_presence(**data)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\tools\discuss.py", line 36, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\ir_websocket.py", line 42, in _update_mail_presence
+    self.env["mail.presence"]._try_update_presence(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\mail_presence.py", line 73, in _try_update_presence
+    self.env.cr.commit()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 555, in commit
+    self.postcommit.run()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\misc.py", line 1156, in run
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\models\bus.py", line 157, in notify
+    with odoo.sql_db.db_connect("postgres").cursor() as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:26:36,268 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:36] "POST /base_setup/demo_active HTTP/1.1" 200 - 2 0.002 0.024
+2025-11-14 06:26:36,543 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:36] "POST /base_setup/data HTTP/1.1" 200 - 5 0.003 0.004
+2025-11-14 06:26:36,630 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:36] "POST /web/action/load HTTP/1.1" 200 - 9 0.004 0.012
+2025-11-14 06:26:37,022 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:37] "POST /web/dataset/call_kw/res.config.settings/onchange#res.config.settings.onchange HTTP/1.1" 200 - 45 0.009 0.060
+2025-11-14 06:26:38,274 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:38] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.000
+2025-11-14 06:26:38,902 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:38] "POST /web/action/load HTTP/1.1" 200 - 10 0.008 0.008
+2025-11-14 06:26:39,225 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:39] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 41 0.040 0.046
+2025-11-14 06:26:39,239 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:39] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 1 0.001 0.004
+2025-11-14 06:26:39,586 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:39] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.007 0.005
+2025-11-14 06:26:39,594 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:39] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 43 0.035 0.019
+2025-11-14 06:26:39,676 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:39] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.006 0.123
+2025-11-14 06:26:40,087 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:40] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.000 0.006
+2025-11-14 06:26:40,360 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:40] "POST /web/action/load HTTP/1.1" 200 - 9 0.008 0.009
+2025-11-14 06:26:40,386 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:40] "POST /web/dataset/call_kw/base.module.update/get_views#base.module.update.get_views HTTP/1.1" 200 - 11 0.007 0.007
+2025-11-14 06:26:40,708 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:40] "POST /web/dataset/call_kw/base.module.update/onchange#base.module.update.onchange HTTP/1.1" 200 - 2 0.001 0.002
+2025-11-14 06:26:41,701 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:41] "POST /web/dataset/call_kw/base.module.update/web_save#base.module.update.web_save HTTP/1.1" 200 - 5 0.006 0.008
+2025-11-14 06:26:42,018 21100 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user 23521600@gm.uit.edu.vn #2 via 127.0.0.1 
+2025-11-14 06:26:42,683 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'crm_custom', defaulting to '' 
+2025-11-14 06:26:42,683 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'crm_custom', defaulting to LGPL-3 
+2025-11-14 06:26:42,715 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'facebook_lead_integration', defaulting to '' 
+2025-11-14 06:26:42,715 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'facebook_lead_integration', defaulting to LGPL-3 
+2025-11-14 06:26:44,098 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:44] "POST /web/dataset/call_button/base.module.update/update_module#base.module.update.update_module HTTP/1.1" 200 - 1581 0.700 1.385
+2025-11-14 06:26:47,509 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:47] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 41 0.025 0.014
+2025-11-14 06:26:47,868 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:47] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 4 0.010 0.046
+2025-11-14 06:26:48,080 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:48] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.005 0.002
+2025-11-14 06:26:58,035 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:58] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 41 0.026 0.018
+2025-11-14 06:26:58,352 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'crm_custom', defaulting to '' 
+2025-11-14 06:26:58,352 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'crm_custom', defaulting to LGPL-3 
+2025-11-14 06:26:58,352 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'facebook_lead_integration', defaulting to '' 
+2025-11-14 06:26:58,352 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'facebook_lead_integration', defaulting to LGPL-3 
+2025-11-14 06:26:58,359 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:58] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.000 0.011
+2025-11-14 06:26:58,616 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:26:58] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.000 0.005
+2025-11-14 06:27:01,010 21100 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_install on ['Facebook Lead Integration'] to user 23521600@gm.uit.edu.vn #2 via 127.0.0.1 
+2025-11-14 06:27:01,010 21100 INFO odoo odoo.addons.base.models.ir_module: User #2 triggered module installation 
+2025-11-14 06:27:01,012 21100 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Facebook Lead Integration'] to user 23521600@gm.uit.edu.vn #2 via 127.0.0.1 
+2025-11-14 06:27:01,180 21100 INFO odoo odoo.modules.loading: loading 1 modules... 
+2025-11-14 06:27:01,188 21100 INFO odoo odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2025-11-14 06:27:01,223 21100 INFO odoo odoo.modules.loading: updating modules list 
+2025-11-14 06:27:01,223 21100 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2025-11-14 06:27:01,750 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'crm_custom', defaulting to '' 
+2025-11-14 06:27:01,750 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'crm_custom', defaulting to LGPL-3 
+2025-11-14 06:27:01,768 21100 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'facebook_lead_integration', defaulting to '' 
+2025-11-14 06:27:01,768 21100 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'facebook_lead_integration', defaulting to LGPL-3 
+2025-11-14 06:27:02,860 21100 INFO odoo odoo.modules.loading: loading 122 modules... 
+2025-11-14 06:27:02,955 21100 INFO odoo odoo.modules.loading: Loading module facebook_lead_integration (122/122) 
+2025-11-14 06:27:03,450 21100 INFO odoo odoo.registry: module facebook_lead_integration: creating or updating database tables 
+2025-11-14 06:27:03,672 21100 INFO odoo odoo.addons.base.models.ir_module: module facebook_lead_integration: no translation for language vi_VN 
+2025-11-14 06:27:03,696 21100 WARNING odoo odoo.modules.loading: The models ['zalo.oa'] have no access rules in module facebook_lead_integration, consider adding some, like:
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+facebook_lead_integration.access_zalo_oa,access_zalo_oa,facebook_lead_integration.model_zalo_oa,base.group_user,1,0,0,0 
+2025-11-14 06:27:03,696 21100 INFO odoo odoo.modules.loading: Module facebook_lead_integration loaded in 0.74s, 43 queries (+43 other) 
+2025-11-14 06:27:03,696 21100 INFO odoo odoo.modules.loading: 122 modules loaded in 0.84s, 43 queries (+43 extra) 
+2025-11-14 06:27:04,482 21100 INFO odoo odoo.registry: verifying fields for every extended model 
+2025-11-14 06:27:05,599 21100 INFO odoo odoo.modules.loading: Modules loaded. 
+2025-11-14 06:27:05,622 21100 INFO odoo odoo.registry: Registry changed, signaling through the database 
+2025-11-14 06:27:05,622 21100 INFO odoo odoo.registry: Registry loaded in 4.469s 
+2025-11-14 06:27:05,622 21100 INFO odoo odoo.addons.base.models.ir_module: getting next ir.actions.todo() 
+2025-11-14 06:27:05,667 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:05] "POST /web/dataset/call_button/ir.module.module/button_immediate_install#ir.module.module.button_immediate_install HTTP/1.1" 200 - 3318 2.358 2.305
+2025-11-14 06:27:05,981 21100 INFO odoo odoo.addons.base.models.ir_http: Generating routing map for key 1 
+2025-11-14 06:27:10,007 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:10] "GET /odoo HTTP/1.1" 200 - 96 0.055 3.971
+2025-11-14 06:27:10,102 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:10] "GET /web/webclient/load_menus HTTP/1.1" 200 - 19 0.027 0.047
+2025-11-14 06:27:10,320 21100 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+    super().handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 362, in run_wsgi
+    execute(self.server.app)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 359, in execute
+    application_iter.close()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wsgi.py", line 260, in close
+    callback()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wrappers\response.py", line 407, in close
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 995, in <lambda>
+    response.call_on_close(lambda: cls._serve_forever(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 1109, in _serve_forever
+    for message in websocket.get_messages():
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 356, in get_messages
+    message = self._process_next_message()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 489, in _process_next_message
+    self._handle_control_frame(frame)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 639, in _handle_control_frame
+    self._send_close_frame(code, reason)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 581, in _send_close_frame
+    self._send_frame(CloseFrame(code, reason))
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 574, in _send_frame
+    return self._terminate()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 622, in _terminate
+    with acquire_cursor(self._db) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 236, in __exit__
+    self.commit()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 555, in commit
+    self.postcommit.run()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\misc.py", line 1156, in run
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\models\bus.py", line 157, in notify
+    with odoo.sql_db.db_connect("postgres").cursor() as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:27:10,320 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:10] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 8 0.008 0.057
+2025-11-14 06:27:10,590 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:10] "GET /web/webclient/translations?hash=&lang=en_US HTTP/1.1" 200 - 2 0.003 0.005
+2025-11-14 06:27:10,924 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:10] "POST /web/action/load HTTP/1.1" 200 - 6 0.010 0.000
+2025-11-14 06:27:11,064 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.047 0.007
+2025-11-14 06:27:11,207 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "GET /bus/websocket_worker_bundle?v=saas-18.5-1 HTTP/1.1" 304 - 4 0.015 0.021
+2025-11-14 06:27:11,227 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "POST /mail/data HTTP/1.1" 200 - 76 0.134 0.091
+2025-11-14 06:27:11,268 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "POST /mail/data HTTP/1.1" 200 - 80 0.164 0.103
+2025-11-14 06:27:11,488 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "POST /discuss/channel/messages HTTP/1.1" 200 - 29 0.038 0.040
+2025-11-14 06:27:11,533 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "GET /websocket?version=saas-18.5-1 HTTP/1.1" 101 - 1 0.001 0.009
+2025-11-14 06:27:11,771 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "POST /discuss/channel/members HTTP/1.1" 200 - 16 0.026 0.002
+2025-11-14 06:27:11,875 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:11] "GET /web/bundle/web.assets_emoji?lang=en_US&debug=1 HTTP/1.1" 200 - 2 0.001 0.003
+2025-11-14 06:27:12,171 21100 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+    super().handle()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 362, in run_wsgi
+    execute(self.server.app)
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 359, in execute
+    application_iter.close()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wsgi.py", line 260, in close
+    callback()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\wrappers\response.py", line 407, in close
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 995, in <lambda>
+    response.call_on_close(lambda: cls._serve_forever(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 1112, in _serve_forever
+    req.serve_websocket_message(message)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 911, in serve_websocket_message
+    service_model.retrying(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\model.py", line 184, in retrying
+    result = func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\websocket.py", line 922, in _serve_ir_websocket
+    self.env["ir.websocket"]._serve_ir_websocket(event_name, data)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\ir_websocket.py", line 31, in _serve_ir_websocket
+    self._update_mail_presence(**data)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\tools\discuss.py", line 36, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\ir_websocket.py", line 42, in _update_mail_presence
+    self.env["mail.presence"]._try_update_presence(
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\mail\models\mail_presence.py", line 73, in _try_update_presence
+    self.env.cr.commit()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 555, in commit
+    self.postcommit.run()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\misc.py", line 1156, in run
+    func()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\bus\models\bus.py", line 157, in notify
+    with odoo.sql_db.db_connect("postgres").cursor() as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:27:13,620 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:13] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.000
+2025-11-14 06:27:34,182 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:34] "POST /web/action/load HTTP/1.1" 200 - 26 0.030 0.025
+2025-11-14 06:27:34,523 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:34] "POST /web/action/run HTTP/1.1" 200 - 21 0.007 0.025
+2025-11-14 06:27:34,892 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:34] "POST /web/dataset/call_kw/crm.lead/get_views#crm.lead.get_views HTTP/1.1" 200 - 60 0.025 0.116
+2025-11-14 06:27:34,924 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:34] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 - 6 0.005 0.013
+2025-11-14 06:27:35,240 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:35] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 - 8 0.021 0.009
+2025-11-14 06:27:35,642 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:35] "POST /web/dataset/call_kw/res.users/has_group#res.users.has_group HTTP/1.1" 200 - 1 0.002 0.003
+2025-11-14 06:27:35,910 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:35] "GET /web/image/res.users/5/avatar_128 HTTP/1.1" 304 - 8 0.000 0.015
+2025-11-14 06:27:36,003 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.partner/5/avatar_128 HTTP/1.1" 304 - 6 0.013 0.018
+2025-11-14 06:27:36,035 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.users/2/avatar_128 HTTP/1.1" 304 - 8 0.028 0.032
+2025-11-14 06:27:36,044 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.users/1/avatar_128 HTTP/1.1" 304 - 8 0.026 0.038
+2025-11-14 06:27:36,049 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.users/4/avatar_128 HTTP/1.1" 304 - 9 0.022 0.039
+2025-11-14 06:27:36,070 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.partner/3/avatar_128 HTTP/1.1" 304 - 7 0.055 0.032
+2025-11-14 06:27:36,249 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "POST /web/action/run HTTP/1.1" 200 - 19 0.014 0.015
+2025-11-14 06:27:36,325 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 - 2 0.002 0.006
+2025-11-14 06:27:36,369 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 - 8 0.011 0.014
+2025-11-14 06:27:36,375 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.partner/2/avatar_128 HTTP/1.1" 304 - 6 0.007 0.016
+2025-11-14 06:27:36,482 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.partner/1/avatar_128 HTTP/1.1" 304 - 6 0.000 0.014
+2025-11-14 06:27:36,588 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.partner/4/avatar_128 HTTP/1.1" 304 - 6 0.004 0.012
+2025-11-14 06:27:36,601 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:36] "GET /web/image/res.users/3/avatar_128 HTTP/1.1" 304 - 9 0.020 0.010
+2025-11-14 06:27:37,201 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:37] "POST /web/action/run HTTP/1.1" 200 - 19 0.007 0.024
+2025-11-14 06:27:37,441 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:37] "POST /web/dataset/call_kw/crm.lead/read_progress_bar#crm.lead.read_progress_bar HTTP/1.1" 200 - 2 0.003 0.002
+2025-11-14 06:27:37,546 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:37] "POST /web/dataset/call_kw/crm.lead/web_read_group#crm.lead.web_read_group HTTP/1.1" 200 - 8 0.017 0.010
+2025-11-14 06:27:37,553 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:37] "POST /web/dataset/call_kw/crm.lead/get_views#crm.lead.get_views HTTP/1.1" 200 - 7 0.007 0.025
+2025-11-14 06:27:37,818 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:37] "POST /web/dataset/call_kw/crm.lead/onchange#crm.lead.onchange HTTP/1.1" 200 - 8 0.015 0.007
+2025-11-14 06:27:45,832 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:45] "POST /web/action/load HTTP/1.1" 200 - 10 0.005 0.010
+2025-11-14 06:27:46,223 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 37 0.024 0.050
+2025-11-14 06:27:46,411 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 1 0.000 0.005
+2025-11-14 06:27:46,550 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.012 0.002
+2025-11-14 06:27:46,585 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 43 0.020 0.027
+2025-11-14 06:27:46,615 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 4 0.019 0.058
+2025-11-14 06:27:46,727 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:46] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.004 0.002
+2025-11-14 06:27:51,844 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:51] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 41 0.021 0.019
+2025-11-14 06:27:52,068 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:52] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.002 0.002
+2025-11-14 06:27:52,151 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:52] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.000 0.000
+2025-11-14 06:27:53,763 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:53] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 41 0.007 0.026
+2025-11-14 06:27:54,096 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:54] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.000 0.012
+2025-11-14 06:27:54,344 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:54] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.001 0.002
+2025-11-14 06:27:55,745 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:55] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.005
+2025-11-14 06:27:56,063 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:56] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 1 0.000 0.008
+2025-11-14 06:27:56,340 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:56] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 16 0.029 0.005
+2025-11-14 06:27:56,403 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:27:56] "GET /web/image/ir.module.module/678/icon_image?unique=1763101621000 HTTP/1.1" 200 - 3 0.007 0.004
+2025-11-14 06:28:05,558 6396 INFO odoo odoo.modules.loading: loading 1 modules... 
+2025-11-14 06:28:05,565 6396 INFO odoo odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2025-11-14 06:28:05,576 6396 WARNING odoo odoo.modules.module: Missing `author` key in manifest for 'facebook_lead_integration', defaulting to '' 
+2025-11-14 06:28:05,576 6396 WARNING odoo odoo.modules.module: Missing `license` key in manifest for 'facebook_lead_integration', defaulting to LGPL-3 
+2025-11-14 06:28:05,651 6396 INFO odoo odoo.modules.loading: loading 122 modules... 
+2025-11-14 06:28:08,650 6396 INFO odoo odoo.modules.loading: 122 modules loaded in 3.00s, 0 queries (+0 extra) 
+2025-11-14 06:28:09,083 6396 INFO odoo odoo.modules.loading: Modules loaded. 
+2025-11-14 06:28:09,168 6396 INFO odoo odoo.registry: Registry loaded in 3.689s 
+2025-11-14 06:28:09,171 6396 INFO odoo odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2025-11-14 06:28:09,298 6396 WARNING odoo py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 570, in cron_thread
+    _run_cron(cr)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 562, in _run_cron
+    IrCron._process_jobs(db_name)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 154, in _process_jobs
+    cls._process_jobs_loop(cron_cr, job_ids=[job['id'] for job in jobs])
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 191, in _process_jobs_loop
+    registry[IrCron._name]._process_job(cron_cr, job)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 391, in _process_job
+    status = cls._run_job(job)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 459, in _run_job
+    cron._callback(job['cron_name'], job['ir_actions_server_id'])
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\addons\base\models\ir_cron.py", line 608, in _callback
+    if self.pool != self.pool.check_signaling():
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\orm\registry.py", line 1044, in check_signaling
+    with nullcontext(cr) if cr is not None else closing(self.cursor(readonly=True)) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\orm\registry.py", line 1150, in cursor
+    return self._db.cursor()
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:28:10,313 6396 INFO odoo odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2025-11-14 06:28:10,320 6396 INFO odoo odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-11-14 06:28:10,382 6396 INFO odoo odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2025-11-14 06:28:10,500 6396 INFO odoo odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2025-11-14 06:28:10,766 6396 INFO odoo odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2025-11-14 06:28:10,812 6396 INFO odoo odoo.addons.sms.models.sms_sms: GC'd 0 sms marked for deletion 
+2025-11-14 06:28:10,903 6396 INFO odoo odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2025-11-14 06:28:10,922 6396 INFO odoo odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index 
+2025-11-14 06:28:10,970 6396 INFO odoo odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 157; remaining 0; duration 1.80s) 
+2025-11-14 06:28:41,768 21100 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 570, in cron_thread
+    _run_cron(cr)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 546, in _run_cron
+    all_db_names = OrderedSet(cron_database_list())
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 111, in cron_database_list
+    return config['db_name'] or list_dbs(True)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\db.py", line 447, in list_dbs
+    with closing(db.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:29:45,395 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:29:45] "GET /facebook/lead/webhook HTTP/1.1" 405 - 1 0.000 0.000
+2025-11-14 06:29:45,486 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:29:45] "GET /favicon.ico HTTP/1.1" 301 - 6 0.012 0.008
+2025-11-14 06:29:53,920 21100 WARNING ? py.warnings: C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py:687: UserWarning: Postgres version is 120004, lower than minimum required 130000
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 570, in cron_thread
+    _run_cron(cr)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 546, in _run_cron
+    all_db_names = OrderedSet(cron_database_list())
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\server.py", line 111, in cron_database_list
+    return config['db_name'] or list_dbs(True)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\service\db.py", line 447, in list_dbs
+    with closing(db.cursor()) as cr:
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\tools\func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+  File "C:\Program Files\Odoo 19.0.20251008\server\odoo\sql_db.py", line 687, in borrow
+    warnings.warn(f"Postgres version is {result.server_version}, lower than minimum required {MIN_PG_VERSION * 10000}")
+ 
+2025-11-14 06:39:16,987 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:39:16] "POST /web/action/load HTTP/1.1" 200 - 9 0.004 0.010
+2025-11-14 06:39:17,683 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:39:17] "POST /web/dataset/call_kw/res.config.settings/get_views#res.config.settings.get_views HTTP/1.1" 200 - 395 0.175 0.280
+2025-11-14 06:39:17,862 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:39:17] "POST /web/dataset/call_kw/res.config.settings/onchange#res.config.settings.onchange HTTP/1.1" 200 - 212 0.076 0.067
+2025-11-14 06:39:18,346 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:39:18] "POST /base_setup/demo_active HTTP/1.1" 200 - 2 0.002 0.005
+2025-11-14 06:39:18,369 21100 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:39:18] "POST /base_setup/data HTTP/1.1" 200 - 6 0.005 0.002
+2025-11-14 06:41:34,287 21100 WARNING ? odoo.service.server: Thread <Thread(odoo.service.http.request.12424, started 12424)> virtual real time limit (135/120s) reached. 
+2025-11-14 06:41:34,287 21100 INFO ? odoo.service.server: Dumping stacktrace of limit exceeding threads before reloading 
+2025-11-14 06:41:34,288 21100 INFO ? odoo.tools.misc: 
+# Thread: <Thread(odoo.service.http.request.12424, started 12424)> (db:n/a) (uid:n/a) (url:n/a) (qc:n/a qt:n/a pt:n/a)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+  self._bootstrap_inner()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+  self.run()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+  self._target(*self._args, **self._kwargs)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+  self.finish_request(request, client_address)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+  self.RequestHandlerClass(request, client_address, self)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+  self.handle()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+  super().handle()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+  self.handle_one_request()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 404, in handle_one_request
+  self.raw_requestline = self.rfile.readline(65537)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socket.py", line 707, in readinto
+  return self._sock.recv_into(b) 
+2025-11-14 06:44:43,011 6396 INFO odoo odoo.addons.base.models.ir_http: Generating routing map for key 1 
+2025-11-14 06:44:43,105 6396 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:44:43] "GET /websocket?version=saas-18.5-1 HTTP/1.1" 101 - 8 0.032 0.083
+2025-11-14 06:44:43,504 6396 INFO odoo werkzeug: 127.0.0.1 - - [14/Nov/2025 06:44:43] "POST /bus/has_missed_notifications HTTP/1.1" 200 - 2 0.015 0.062
+2025-11-14 06:44:43,550 6396 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2025-11-14 06:47:03,224 6396 WARNING ? odoo.service.server: Thread <Thread(odoo.service.http.request.16008, started 16008)> virtual real time limit (139/120s) reached. 
+2025-11-14 06:47:03,224 6396 INFO ? odoo.service.server: Dumping stacktrace of limit exceeding threads before reloading 
+2025-11-14 06:47:03,224 6396 INFO ? odoo.tools.misc: 
+# Thread: <Thread(odoo.service.http.request.16008, started 16008)> (db:n/a) (uid:n/a) (url:n/a) (qc:n/a qt:n/a pt:n/a)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1030, in _bootstrap
+  self._bootstrap_inner()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1073, in _bootstrap_inner
+  self.run()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\threading.py", line 1010, in run
+  self._target(*self._args, **self._kwargs)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 692, in process_request_thread
+  self.finish_request(request, client_address)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 362, in finish_request
+  self.RequestHandlerClass(request, client_address, self)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socketserver.py", line 761, in __init__
+  self.handle()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\site-packages\werkzeug\serving.py", line 390, in handle
+  super().handle()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 436, in handle
+  self.handle_one_request()
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\http\server.py", line 404, in handle_one_request
+  self.raw_requestline = self.rfile.readline(65537)
+File: "C:\Program Files\Odoo 19.0.20251008\python\Lib\socket.py", line 707, in readinto
+  return self._sock.recv_into(b) 
